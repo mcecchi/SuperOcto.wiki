@@ -1,3 +1,4 @@
 # To do
-- [ ] Italian translation
+- [x] Create task list
 - [ ] Debug, debug, debug...
+- [ ] Italian translation
