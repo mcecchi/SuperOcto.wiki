@@ -1,0 +1,3 @@
+# To do
+- [ ] Italian translation
+- [ ] Debug, debug, debug...
