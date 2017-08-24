@@ -1,4 +1,4 @@
-`
+```
 #
 # Setup OctoPrint
 #
@@ -56,4 +56,4 @@ pip install Image
 cd ~/SuperOcto/RoboLCD
 octoprint dev plugin:install
 # Test RoboLCD
-`
+```
