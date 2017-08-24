@@ -1,4 +1,5 @@
 # To do
 - [x] Create task list
 - [ ] Debug, debug, debug...
-- [ ] Italian translation
+- [X] Italian translation
+- [ ] Debug on translations' strings length
