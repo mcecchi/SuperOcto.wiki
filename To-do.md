@@ -7,3 +7,4 @@
 - [ ] Add a thread in RoboLCD for monitoring UPS status
 - [ ] Add an appropriate user interface for Denkovi board (asserved plugs) - clone [here](https://github.com/mcecchi/OctoPower)
 - [ ] Remove Update item in Utility Menù
+- [ ] With new resolution Qr-Code corners aren't centered
