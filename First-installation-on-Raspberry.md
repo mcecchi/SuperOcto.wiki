@@ -13,7 +13,9 @@ pip install --upgrade pip
 pip install -e .[develop]
 #
 # Virtual printer fix for ambient temp
-# I'm waiting Gina Häußge official implementation https://github.com/foosel/OctoPrint/pull/2087
+# I'm waiting Gina Häußge official implementation
+# [https://github.com/foosel/OctoPrint/pull/2087](https://github.com/foosel/OctoPrint/pull/2087)
+# https://github.com/foosel/OctoPrint/pull/2087
 #
 cd ~
 git clone https://github.com/mcecchi/SuperOcto.git
