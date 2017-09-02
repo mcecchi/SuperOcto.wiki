@@ -9,3 +9,4 @@
 - [ ] Disable online update, leaving utilities->update menu item for future work
 - [x] With new resolution Qr-Code corners aren't centered
 - [ ] Test with ODM-1 printer
+- [x] Bad signal quality in octoprint-netconnectd (netconnectd client) - solved
