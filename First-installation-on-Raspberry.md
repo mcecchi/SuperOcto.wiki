@@ -51,6 +51,12 @@ cd ~/SuperOcto/OctoPrint-FirmwareUpdater
 octoprint dev plugin:install
 # Test OctoPrint-FirmwareUpdater
 #
+# Setup OctoPrint-Netconnectd
+#
+cd ~/SuperOcto/OctoPrint-Netconnectd
+octoprint dev plugin:install
+# Test OctoPrint-Netconnectd
+#
 # Setup RoboLCD
 #
 pip install Image
