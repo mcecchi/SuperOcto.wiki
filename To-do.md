@@ -6,7 +6,7 @@
 - [ ] apcupsd setup and configuration (see [Configure apcupsd on Raspberry PI](https://www.raffaelechiatto.com/configurazione-raspberry-pi2-gestire-monitorare-un-ups-apc-tramite-collegamento-usb/))
 - [ ] Add a thread in RoboLCD for monitoring UPS status
 - [ ] Add an appropriate user interface for Denkovi board (asserved plugs) - clone [here](https://github.com/mcecchi/OctoPower)
-- [ ] Disable online update, leaving utilities->update menu item for future work
+- [x] Update update system - get update from right repository
 - [x] With new resolution Qr-Code corners aren't centered
 - [ ] Test with ODM-1 printer
 - [x] Bad signal quality in octoprint-netconnectd (netconnectd client) - solved
