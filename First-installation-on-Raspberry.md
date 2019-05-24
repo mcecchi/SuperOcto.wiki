@@ -10,7 +10,7 @@ cd OctoPrint
 virtualenv venv
 source venv/bin/activate
 pip install --upgrade pip
-pip install -e .[develop]
+pip install -e .[develop,plugins]
 #
 # Virtual printer fix for ambient temp
 # I'm waiting Gina Häußge official implementation
